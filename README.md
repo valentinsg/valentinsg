@@ -1,11 +1,19 @@
+<a id="readme-top"></a>
+
 <h1 align="center">Hey, I'm Valentín 👋</h1>
 <h3 align="center">Product Builder · Full-Stack Engineer · Mar del Plata, Argentina 🇦🇷</h3>
+
+<p align="center">
+  <a href="#english">🇺🇸 English</a> · <a href="#español">🇦🇷 Español</a>
+</p>
 
 <p align="center">
   <a href="https://valentinsg-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-valentinsg--portfolio.vercel.app-111111?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/valent%C3%ADn-s-761910200/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:sanchezguevaravalentin@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say_hi-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
+
+<a id="english"></a>
 
 I like having ideas and turning them into products, systems or businesses. Six years writing code, three of them professional — shipping web products end to end: React/Next.js/TypeScript on the front, Node.js/Java/PostgreSQL on the back, across Web3 tools, 24/7 ops platforms, SaaS, e-commerce and real-time data products. I'm always learning something new or looking for ways to make what I build grow without breaking.
 
@@ -42,7 +50,37 @@ I like having ideas and turning them into products, systems or businesses. Six y
 ### Beyond code
 Boca Juniors fan 💙💛, more into video games than movies, a hip-hop nerd in good measure. There's always a side project going — builder before anything.
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=valentinsg&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=valentinsg&layout=compact&hide_border=true" />
-</p>
+<br>
+
+---
+
+<a id="español"></a>
+
+<p align="center"><sub><a href="#readme-top">↑ Back to top</a></sub></p>
+
+Me gusta tener ideas y convertirlas en productos, sistemas o negocios. Seis años escribiendo código, tres de ellos profesionales — construyendo y sosteniendo productos web de punta a punta: React/Next.js/TypeScript en el frontend, Node.js/Java/PostgreSQL en el backend, en herramientas Web3, plataformas de operaciones 24/7, SaaS, e-commerce y productos con datos en tiempo real. Siempre estoy aprendiendo algo nuevo o buscando cómo hacer que lo que construyo crezca sin romperse.
+
+**🟢 Disponible para roles full-stack / product engineer — remoto o Argentina.**
+
+### Qué estoy construyendo ahora
+- 🧾 [Stockeo](https://www.stockeo.app/) — SaaS de inventario: backend en Java, frontend en Next.js, suscripciones con Mercado Pago
+- ⚽ [Pelotita](https://pelotita-football-platform-three.vercel.app/) — datos de fútbol y ligas de fantasía, 10k+ partidos procesados
+- 🏥 [Avi Salud](https://www.avisalud.com.ar/) — sitio web de salud + sistema interno de operaciones
+- 🏛️ Simulador presidencial — un juego bizarro que construyo con amigos, por diversión
+- 🛠️ [Estudio Ve](https://estudiove.com) — el estudio de productos que co-fundé
+
+### Stack
+TypeScript · React · Next.js · Node.js · Java · PostgreSQL · Tailwind CSS · WordPress · Shopify
+
+### Algunos proyectos
+| Repo | Qué es |
+|---|---|
+| [product-builder-portfolio](https://github.com/valentinsg/product-builder-portfolio) | Este portfolio — Next.js, bilingüe EN/ES |
+| [claridad](https://github.com/valentinsg/claridad) | Mapa colaborativo de seguridad para Mar del Plata — reportes geolocalizados, alertas en tiempo real, botón de pánico |
+| [sistema-bar](https://github.com/valentinsg/sistema-bar) | Sistema de reservas y contador en vivo para un local nocturno — Next.js + Supabase realtime |
+| [Busy-Web](https://github.com/valentinsg/Busy-Web) | Busy Streetwear — e-commerce que fundé y manejé de punta a punta |
+| [presidencial-bardo](https://github.com/valentinsg/presidencial-bardo) | Simulador presidencial — juego independiente, proyecto personal |
+| [filter-fresh](https://github.com/valentinsg/filter-fresh) | Sitio de cliente construido durante mi paso por Harmonica |
+
+### Más allá del código
+Fanático de Boca Juniors 💙💛, más de videojuegos que de cine, melómano de cultura hip-hop en su justa medida. Siempre tengo un proyecto paralelo dando vueltas — builder antes que todo.
