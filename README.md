@@ -12,7 +12,6 @@ I like having ideas and turning them into products, systems or businesses. Six y
 **🟢 Open to full-stack / product engineer roles — remote or Argentina.**
 
 ### What I'm building now
-- 🧾 [Stockeo](https://www.stockeo.app/) — inventory SaaS: Java backend, Next.js frontend, Mercado Pago subscriptions
 - ⚽ [Pelotita](https://pelotita-football-platform-three.vercel.app/) — football data & fantasy leagues, 10k+ matches processed
 - 🏥 [Avi Salud](https://www.avisalud.com.ar/) — healthcare website + internal ops system
 - 🏛️ Presidential Simulator — a bizarre indie game I build with friends, purely for fun
