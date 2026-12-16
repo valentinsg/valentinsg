@@ -12,7 +12,7 @@ I like having ideas and turning them into products, systems or businesses. Six y
 **🟢 Open to full-stack / product engineer roles — remote or Argentina.**
 
 ### What I'm building now
-- ⚽ [Pelotita](https://pelotita-football-platform-three.vercel.app/) — football data & fantasy leagues, 10k+ matches processed
+- ⚽ [Pelotita](https://pelotita.com.ar) — football data & fantasy leagues, 10k+ matches processed
 - 🏥 [Avi Salud](https://www.avisalud.com.ar/) — healthcare website + internal ops system
 - 🏛️ Presidential Simulator — a bizarre indie game I build with friends, purely for fun
 - 🛠️ [Estudio Ve](https://estudiove.com) — the product studio I co-founded
@@ -36,7 +36,6 @@ I like having ideas and turning them into products, systems or businesses. Six y
 | [sistema-bar](https://github.com/valentinsg/sistema-bar) | Reservation + live headcount system for a nightlife venue — Next.js + Supabase realtime |
 | [Busy-Web](https://github.com/valentinsg/Busy-Web) | Busy Streetwear — e-commerce I founded and ran end to end |
 | [presidencial-bardo](https://github.com/valentinsg/presidencial-bardo) | Presidential Simulator — indie game, hobby project |
-| [filter-fresh](https://github.com/valentinsg/filter-fresh) | Client site built during my time at Harmonica |
 
 ### Beyond code
 Boca Juniors fan 💙💛, more into video games than movies, a hip-hop nerd in good measure. There's always a side project going — builder before anything.
